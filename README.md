@@ -23,9 +23,9 @@ Currently **Software Developer and Project Manager** at the **Dokuz Eylul Univer
 | [Sporthink KPI Dashboard](https://github.com/ademyavuzz/sporthink-kpi-dashboard) | Internal SaaS unifying GA4, Meta Ads, Google Ads and e-commerce data into 31 KPIs across 11 dashboard pages. Running in production. Awarded third place. | FastAPI, React 19, TypeScript, MySQL, Celery, Docker |
 | [Car Price Predictor](https://github.com/ademyavuzz/car-price-predictor) | End to end second hand vehicle price prediction for the Izmir market, from web scraped data to a deployed prediction API. | CatBoost, FastAPI, React |
 | [Deep Learning Lab](https://github.com/ademyavuzz/deep-learning-project) | Four PyTorch architectures implemented from scratch: ANN, CNN, RNN and LSTM, each with its own training and evaluation pipeline. | PyTorch, torchvision |
-| [Diamond Price Prediction](https://github.com/ademyavuzz/DiamondPriceProject) | Support Vector Regression on 53,940 records, served through a FastAPI prediction endpoint with a web interface. | scikit-learn, FastAPI, Jinja2 |
-| [Algerian Forest Fire ML](https://github.com/ademyavuzz/AlgerianForestFireML) | Paired classification and regression study on wildfire data, with hyperparameter search and model comparison. | scikit-learn, pandas |
-| [Carbon Footprint DSS](https://github.com/ademyavuzz/DecisionSupportSystemsCarbonFoot) | Decision support system tracking production output, energy consumption, productivity and carbon emissions for a manufacturing plant. | Node.js, Express, MySQL, Chart.js |
+| [Diamond Price Prediction](https://github.com/ademyavuzz/diamond-price-prediction) | Support Vector Regression on 53,940 records, served through a FastAPI prediction endpoint with a web interface. | scikit-learn, FastAPI, Jinja2 |
+| [Algerian Forest Fire ML](https://github.com/ademyavuzz/algerian-forest-fire-ml) | Paired classification and regression study on wildfire data, with hyperparameter search and model comparison. | scikit-learn, pandas |
+| [Carbon Footprint DSS](https://github.com/ademyavuzz/carbon-footprint-dss) | Decision support system tracking production output, energy consumption, productivity and carbon emissions for a manufacturing plant. | Node.js, Express, MySQL, Chart.js |
 
 ## Technical skills
 
